@@ -9,3 +9,4 @@ export * from "./messageQueue";
 export * from "./objectStorage";
 export * from "./telegram";
 export * from "./timer";
+export * from "./vk";

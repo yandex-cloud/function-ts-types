@@ -14,6 +14,7 @@ import {
     ObjectStorage,
     Telegram,
     Timer,
+    Vk,
 } from "./triggers";
 
 export namespace Handler {
@@ -53,4 +54,5 @@ export namespace Handler {
     export type Mail = FunctionHandler<Mail.Event, any>;
     export type Max = FunctionHandler<Max.Event, any>;
     export type Telegram = FunctionHandler<Telegram.Event, any>;
+    export type Vk = FunctionHandler<Vk.Event, any>;
 }
