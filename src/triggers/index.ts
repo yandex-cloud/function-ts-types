@@ -10,3 +10,4 @@ export * from "./objectStorage";
 export * from "./telegram";
 export * from "./timer";
 export * from "./vk";
+export * from "./yandexForms";

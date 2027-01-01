@@ -15,6 +15,7 @@ import {
     Telegram,
     Timer,
     Vk,
+    YandexForms,
 } from "./triggers";
 
 export namespace Handler {
@@ -55,4 +56,5 @@ export namespace Handler {
     export type Max = FunctionHandler<Max.Event, any>;
     export type Telegram = FunctionHandler<Telegram.Event, any>;
     export type Vk = FunctionHandler<Vk.Event, any>;
+    export type YandexForms = FunctionHandler<YandexForms.Event, any>;
 }
