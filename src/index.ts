@@ -11,6 +11,7 @@ import {
     Mail,
     MessageQueue,
     ObjectStorage,
+    Telegram,
     Timer,
 } from "./triggers";
 
@@ -49,4 +50,5 @@ export namespace Handler {
     export type CloudLogging = FunctionHandler<CloudLogging.Event, any>;
     export type Budget = FunctionHandler<Budget.Event, any>;
     export type Mail = FunctionHandler<Mail.Event, any>;
+    export type Telegram = FunctionHandler<Telegram.Event, any>;
 }

@@ -6,4 +6,5 @@ export * from "./iotCore";
 export * from "./mail";
 export * from "./messageQueue";
 export * from "./objectStorage";
+export * from "./telegram";
 export * from "./timer";
