@@ -9,7 +9,8 @@
                 "folder_id": "b1g88tflru0ek1omtsu0"
             },
             "details": {
-                "trigger_id": "a1sfe084v4se4morbu2i"
+                "trigger_id": "a1sfe084v4se4morbu2i",
+                "payload": "payload-message"
             }
         }
     ]
