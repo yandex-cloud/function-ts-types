@@ -1,0 +1,16 @@
+{
+    "message_id": 1702332164147004,
+    "timestamp": 1702332164,
+    "chat": {
+        "type": "private",
+        "id": "<chat_id>"
+    },
+    "from": {
+        "id": "<guid>",
+        "display_name": "Ivan Ivanov",
+        "login": "ivan_ivanov",
+        "robot": false
+    },
+    "update_id": 1571239,
+    "text": "Oh hi Mark"
+}
