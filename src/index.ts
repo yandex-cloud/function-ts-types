@@ -8,6 +8,7 @@ import {
     ContainerRegistry,
     DataStreams,
     IotCore,
+    Mail,
     MessageQueue,
     ObjectStorage,
     Timer,
@@ -47,4 +48,5 @@ export namespace Handler {
     export type ContainerRegistry = FunctionHandler<ContainerRegistry.Event, any>;
     export type CloudLogging = FunctionHandler<CloudLogging.Event, any>;
     export type Budget = FunctionHandler<Budget.Event, any>;
+    export type Mail = FunctionHandler<Mail.Event, any>;
 }
