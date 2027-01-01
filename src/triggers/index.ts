@@ -4,6 +4,7 @@ export * from "./containerRegistry";
 export * from "./dataStreams";
 export * from "./iotCore";
 export * from "./mail";
+export * from "./max";
 export * from "./messageQueue";
 export * from "./objectStorage";
 export * from "./telegram";
