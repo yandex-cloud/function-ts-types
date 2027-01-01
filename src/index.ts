@@ -8,9 +8,15 @@ import {
     ContainerRegistry,
     DataStreams,
     IotCore,
+    Mail,
+    Max,
     MessageQueue,
     ObjectStorage,
+    Telegram,
     Timer,
+    Vk,
+    YandexForms,
+    YandexMessenger,
 } from "./triggers";
 
 export namespace Handler {
@@ -47,4 +53,10 @@ export namespace Handler {
     export type ContainerRegistry = FunctionHandler<ContainerRegistry.Event, any>;
     export type CloudLogging = FunctionHandler<CloudLogging.Event, any>;
     export type Budget = FunctionHandler<Budget.Event, any>;
+    export type Mail = FunctionHandler<Mail.Event, any>;
+    export type Max = FunctionHandler<Max.Event, any>;
+    export type Telegram = FunctionHandler<Telegram.Event, any>;
+    export type Vk = FunctionHandler<Vk.Event, any>;
+    export type YandexForms = FunctionHandler<YandexForms.Event, any>;
+    export type YandexMessenger = FunctionHandler<YandexMessenger.Event, any>;
 }

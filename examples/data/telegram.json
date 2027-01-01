@@ -1,0 +1,23 @@
+{
+    "update_id": 936162522,
+    "message": {
+        "message_id": 610,
+        "from": {
+            "id": 123456789,
+            "is_bot": false,
+            "first_name": "John",
+            "last_name": "Doe",
+            "username": "johndoe",
+            "language_code": "en"
+        },
+        "chat": {
+            "id": 123456789,
+            "first_name": "John",
+            "last_name": "Doe",
+            "username": "johndoe",
+            "type": "private"
+        },
+        "date": 1699588625,
+        "text": "Hello, bot!"
+    }
+}

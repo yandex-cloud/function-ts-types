@@ -11,6 +11,7 @@ export namespace Timer {
 
     type Details = {
         trigger_id: string;
+        payload: string;
     };
 
     export type Event = Trigger.Event<
