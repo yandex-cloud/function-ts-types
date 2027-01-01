@@ -1,4 +1,5 @@
 interface Context {
+    functionFolderId: string;
     functionName: string;
     functionVersion: string;
     memoryLimitInMB: string;
